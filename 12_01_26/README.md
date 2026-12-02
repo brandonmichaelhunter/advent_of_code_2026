@@ -44,13 +44,7 @@ In this list, the three most common IDs are 76, 57, and 43. Surely, these are th
 
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
 
-## How to run three_most_common.py
-1. Make sure you have Python 3.11 installed on your machine.
-2. Open a terminal and navigate to the `12_01_26` folder.
-3. Run the following command:
-   ```bash
-   python three_most_common.py      
-   ```
+
 
 # --- Part Two ---
 That worked perfectly! The Elves quickly locate all the contraptions, apparatuses, and gizmos they need.
@@ -61,3 +55,10 @@ This time, you'll need to identify the three least common IDs in the list. In th
 
 Analyze your list of IDs again. What do you get if you multiply together the three IDs which appear least often?
 
+## How to run puzzle.py
+1. Make sure you have Python 3.11 installed on your machine.
+2. Open a terminal and navigate to the `12_01_26` folder.
+3. Run the following command:
+   ```bash
+   python puzzle.py      
+   ```
