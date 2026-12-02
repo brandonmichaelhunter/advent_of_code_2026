@@ -1,0 +1,23 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "python3 .github/skills/": true,
+        "python .github/skills/": true,
+        "./scripts/": true,
+        "/^python \\.github/skills/puzzle-scaffold/scripts/scaffold\\.py$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^test -f */README\\.md && test -f */puzzle\\.py && printf 'verified\\\\n'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python \\.github/skills/puzzle-scaffold/scripts/scaffold\\.py *$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^python \\.github/skills/puzzle-scaffold/scripts/scaffold\\.py 12/25/26$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
