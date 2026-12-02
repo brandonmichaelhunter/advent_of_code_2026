@@ -22,3 +22,13 @@ print(top_three_ids.index[1], top_three_ids.iat[1])
 print(top_three_ids.index[2], top_three_ids.iat[2])
 answer = int(top_three_ids.index[0]) * int(top_three_ids.index[1]) * int(top_three_ids.index[2])
 print('The product of the three most common IDs is:', answer)
+
+top_three_least_common_ids = data_frame['ID'].value_counts().tail(3)     
+# print to screen.
+print('------------------------------------')
+print('The three least common IDs are:')
+print(top_three_least_common_ids.index[0], top_three_least_common_ids.iat[0])
+print(top_three_least_common_ids.index[1], top_three_least_common_ids.iat[1])
+print(top_three_least_common_ids.index[2], top_three_least_common_ids.iat[2])
+answer = int(top_three_least_common_ids.index[0]) * int(top_three_least_common_ids.index[1]) * int(top_three_least_common_ids.index[2])
+print('The product of the three least common IDs is:', answer)
