@@ -43,3 +43,11 @@ Maybe there's a faster way to find what they're looking for: identify the three 
 In this list, the three most common IDs are 76, 57, and 43. Surely, these are the IDs for the gizmos, contraptions, and apparatuses! (Multiplying these IDs together gives 186276.)
 
 Analyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?
+
+## How to run three_most_common.py
+1. Make sure you have Python 3.11 installed on your machine.
+2. Open a terminal and navigate to the `12_01_26` folder.
+3. Run the following command:
+   ```bash
+   python three_most_common.py      
+   ```
